@@ -1,0 +1,21 @@
+h1{
+    color: whitesmoke;
+    background-color: rgb(73, 73, 73);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px 20px 20px 20px;
+    margin-top: 50px;
+    border: 5px solid grey;
+    box-shadow: 10px 10px 20px black;
+    width: fit-content;
+
+}
+*{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container{
+    width: fit-content;
+    border: 3px solid rgb(68, 68, 68);
+    box-shadow: 10px 10px 20px black;
+}
